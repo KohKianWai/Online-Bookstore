@@ -72,8 +72,6 @@ The app runs at `http://localhost:5173`.
 
 ### 3. Run the RAG Chatbot Backend
 
-The bookstore works without this service. Only the AI assistant depends on it.
-
 ```
 cd rag-backend
 python -m venv venv
