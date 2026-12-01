@@ -94,7 +94,7 @@ def retrieve_by_category(category: str, k: int = 1) -> str:
     ])
 
 @tool
-def retrieve_by_vector(query: str, k: int = 5) -> str:
+def retrieve_by_vector(query: str, k: int = 3) -> str:
     """Search books or passages using semantic similarity.
 
     Args:
